@@ -1,14 +1,14 @@
 /** @type {import('next').NextConfig} */
 module.exports = {
+  reactStrictMode: true,
+  poweredByHeader: false,
   images: {
     remotePatterns: [
       {
         protocol: 'https',
         hostname: 'avatars.githubusercontent.com',
-        port: '',
-        pathname: '**'
+        pathname: '/**'
       }
     ]
-  },
-  reactStrictMode: false
+  }
 }
